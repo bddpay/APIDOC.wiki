@@ -4,7 +4,7 @@
 
 Access Key和Secret Key的获取通过
 
-![](https://github.com/bestotc/APIDOC/raw/master/API_Create.png)
+![](https://raw.githubusercontent.com/bddpay/APIDOC/master/intro_key.jpg)
 
 # API签名方法
 ## 步骤 1. 构造规范化请求字符串
