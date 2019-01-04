@@ -144,42 +144,33 @@ POST /v1/api/open/order/detail
 
 |参数名称|类型|描述
 |---|----|----|
-|approveStatus|string||
-|appealTime|string||
-|sysType|string||
-|payTime|string||
-|appealStatus|string||
-|cancelStatus|string||
-|dealPrice|string||
-|idNumber|string||
-|type|string||
-|appealDealTime|string||
-|total|string||
-|varietyId|string||
-|endPayTime|string||
-|currency|string||
-|approveTime|string||
-|applyTime|string||
-|providerName|string||
-|amount|string||
-|paymentJson|string||
-|merchantFee|string||
-|mobile|string||
-|confirmTime|string||
+|tradeSn|string|平台订单号|
+|outOrderSn|string|商户订单号|
+|outUid|string|商户用户id|
+|type|int|订单类型 1-买 2-卖|
+|varietyCode|string|币种代码|
+|status|string|订单状态|
+|amount|string|币数量|
+|dealPrice|string|单价|
+|merchantFee|string|手续费|
+|total|string|法币总额|
+|createTime|string|订单创建时间|
+|approveStatus|string|出金订单审核状态，1-待审核 2-通过 3-拒绝|
+|approveTime|string|卖币审核时间|
+|applyTime|string|匹配到承兑商时间|
+|payTime|long|确认付款时间|
+|confirmTime|string|确认收款时间|
+|cancelStatus|int|取消类型 1-用户 2-系统|
+|cancelTime|long|取消时间|
+|appealStatus|int|申诉状态|
 |appeal|string||
-|appealId|string||
-|endConfirmTime|string||
-|outUid|string||
-|cancelTime|string||
-|createTime|string||
-|varietyCode|string||
-|outOrderSn|string||
-|name|string||
-|tradeSn|string||
-|tradeId|string||
-|paymentInfo|string||
-|status|string||
-|otcOrderSn|string||
+|appealId|string|申诉编号|
+|appealTime|long|申诉时间|
+|appealDealTime|long|申诉关闭时间|
+|endPayTime|long|付款截止时间，还有多少毫秒付款超时|
+|providerName|string|承兑商姓名|
+|paymentJson|string||
+|endConfirmTime|long|截止确认收款时间|
 
 ### 请求示例:
 ```
