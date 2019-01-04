@@ -13,6 +13,7 @@
 | ---|---| ---- | ---- |---- | ---  |
 | 获取账户信息 | /v1/api/open/account|API|POST  Content-Type:application-json|获取账户信息|Y|
 | 获取币种参考价 | /v1/api/open/price|API|POST Content-Type:application-json|获取币种参考价|Y|
+| 订单详情 | /v1/api/open/order/detail|API|POST Content-Type:application-json|获取币种参考价|Y|
 | 出金下单 | /v1/api/open/order/sell|API|POST Content-Type:application-json|卖币下单|Y|
 | 出金订单详情 | /gateway/v1/receive|网关|GET|卖币下单|Y|
 | 入金下单 & 详情 | /gateway/v1/pay|网关|GET|卖币下单|Y|
