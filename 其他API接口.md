@@ -117,7 +117,7 @@ POST /v1/api/open/account
 ```
 
 
-## 获取账户信息
+## 获取订单详情
 
 ```
 POST /v1/api/open/order/detail
