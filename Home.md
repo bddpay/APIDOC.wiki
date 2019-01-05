@@ -6,5 +6,5 @@
 * 签名机制
     * [API签名机制](https://github.com/bddpay/APIDOC/wiki/API%E7%AD%BE%E5%90%8D%E6%9C%BA%E5%88%B6)
     * [网关URL签名机制](https://github.com/bddpay/APIDOC/wiki/%E7%BD%91%E5%85%B3URL%E7%AD%BE%E5%90%8D%E6%9C%BA%E5%88%B6)
-* [异步通知](https://github.com/bddpay/APIDOC/wiki/%E5%BC%82%E6%AD%A5%E9%80%9A%E7%9F%A5)
+
 
